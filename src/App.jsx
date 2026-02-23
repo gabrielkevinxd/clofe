@@ -102,9 +102,9 @@ function App() {
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <Phone size={18} color="var(--color-gold)" /> <span>+55 11 96647-6749</span>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <Instagram size={18} color="var(--color-gold)" /> <span>@clofe.oficial</span>
-          </div>
+          <a href="https://www.instagram.com/clofeconfeitaria/" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'inherit', textDecoration: 'none' }}>
+            <Instagram size={18} color="var(--color-gold)" /> <span>@clofeconfeitaria</span>
+          </a>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <MapPin size={18} color="var(--color-gold)" /> <span>Jardins, SP</span>
           </div>
